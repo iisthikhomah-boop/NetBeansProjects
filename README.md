@@ -1,0 +1,2 @@
+# NetBeansProjects
+segitiga netbeans
